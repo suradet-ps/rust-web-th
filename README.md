@@ -1,19 +1,12 @@
 # rust-web-th
 
-```
-██████╗ ██╗   ██╗███████╗████████╗         ██╗    ██╗███████╗██████╗         ████████╗██╗  ██╗
-██╔══██╗██║   ██║██╔════╝╚══██╔══╝         ██║    ██║██╔════╝██╔══██╗        ╚══██╔══╝██║  ██║
-██████╔╝██║   ██║███████╗   ██║   █████╗   ██║ █╗ ██║█████╗  ██████╔╝   █████╗  ██║   ███████║
-██╔══██╗██║   ██║╚════██║   ██║   ╚════╝   ██║███╗██║██╔══╝  ██╔══██╗   ╚════╝  ██║   ██╔══██║
-██║  ██║╚██████╔╝███████║   ██║            ╚███╔███╔╝███████╗██████╔╝           ██║   ██║  ██║
-╚═╝  ╚═╝ ╚═════╝ ╚══════╝   ╚═╝             ╚══╝╚══╝ ╚══════╝╚═════╝            ╚═╝   ╚═╝  ╚═╝
-```
+[![Deploy](https://github.com/suradet-ps/rust-web-th/actions/workflows/docs.yml/badge.svg)](https://github.com/suradet-ps/rust-web-th/actions/workflows/docs.yml)
+[![GitHub Pages](https://img.shields.io/badge/Pages-live-2ea44f)](https://suradet-ps.github.io/rust-web-th/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/suradet-ps/rust-web-th/issues)
 
 ---
 
 ## ◆ PULSE
-
-[![GitHub Pages](https://img.shields.io/badge/Pages-live-2ea44f)](https://suradet-ps.github.io/rust-web-th/)
 
 A web application has a first handler, and a first repository - rust-web-th is
 the Thai bridge to that exact moment. This is the complete Thai translation of
